@@ -30,15 +30,15 @@ def listar(lista):
     aux = lista
 
     while aux != None:
-        if aux == lista:
-            print('Anterior: ', None)
-        else:
-            print('Anterior: ', aux.anterior.dado)
+        #if aux == lista:
+        #    print('Anterior: ', None)
+        #else:
+        #    print('Anterior: ', aux.anterior.dado)
         print('Dado: ', aux.dado)
-        if aux.proximo == None:
-            print('Proximo: None')
-        else:
-            print('Proximo: ',aux.proximo.dado)
+        #if aux.proximo == None:
+        #    print('Proximo: None')
+        #else:
+        #    print('Proximo: ',aux.proximo.dado)
         aux = aux.proximo
 
 def remover(lista, dado):
