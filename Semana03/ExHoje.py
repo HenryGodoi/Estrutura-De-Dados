@@ -1,19 +1,3 @@
-'''
-Faça um algoritmo que utilize lista duplamente encadeada para armazenar informações de alunos. Cada nó deve conter:
-Identificador (ID)
-Nome do aluno
-Nota final
-O algoritmo deve apresentar o seguinte menu principal:
-Inserir aluno
-Listar alunos
-Remover aluno
-Mostrar situação dos alunos
-Listar todos os alunos classificados como:
-Aprovado (nota ≥ 7,0)
-Exame (nota entre 4,0 e 6,9)
-Reprovado (nota < 4,0)
-Sair
-'''
 
 class No():
     def __init__(self, id, nome, nota):
