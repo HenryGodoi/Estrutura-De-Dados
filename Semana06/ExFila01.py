@@ -38,7 +38,7 @@ def remover(fila_inicio, fila_fim):
         contador += 1
         aux = aux.proximo
         
-    contador - 1
+    contador -= 1
 
     print(f'restam ao total {contador} chamados')
 
