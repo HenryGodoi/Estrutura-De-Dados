@@ -81,5 +81,7 @@ def main():
             lista = adicionar_final(lista, nome, gol)
         elif opc == 4:
             media_gol(lista)
+        elif opc == 5:
+            print('Sair..')
 
 main()
