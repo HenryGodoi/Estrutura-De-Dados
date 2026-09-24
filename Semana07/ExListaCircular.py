@@ -59,6 +59,32 @@ def percorrer_tras(lista, quantidade):
         print(f'{i}° passo - {aux.dado}')
         aux = aux.anterior
 
+def remover(lista, dado):
+    aux = lista
+    
+    if lista is None:
+        print('Vazio')
+
+    while True:
+        if aux == dado:
+            if aux.proximo == aux:
+                print('Único elemento da lista removido')
+                return 
+            elif aux == lista:
+                lista.proximo.anterior = lista.anterior
+                lista.anterior.proximo = lista.proximo
+                lista = lista.proximo
+                return lista
+            else:
+                aux.anterior.proximo = aux.proximo
+                aux.proximo.anterior = aux.anterior
+                return lista
+                
+        elif aux.proximo == lista:
+            print('Dado não encontrado')
+            break
+        aux = aux.proximo
+
 def menu():
     print('1 - Adicionar Inicio')
     print('2 - Adicionar Final')
@@ -88,7 +114,9 @@ def main():
         elif opc == 4:
             quantidade = int(input('Digite a quantidade para percorrer para trás: '))
             percorrer_tras(lista, quantidade)
-
+        elif opc == 5:
+            dado = input('Digite o dado que deseja remover: ')
+            lista = remover(lista, dado)
         elif opc == 6:
             print('Saindo..')
 
