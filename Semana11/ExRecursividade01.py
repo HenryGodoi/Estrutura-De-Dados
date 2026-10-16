@@ -1,5 +1,5 @@
 def mostrar_valor(n):
-    if n < 0:
+    if n < 1:
         return
     print(n)
     mostrar_valor(n - 1)
